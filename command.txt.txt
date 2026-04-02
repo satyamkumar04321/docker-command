@@ -1,0 +1,3 @@
+docker run -d -e COLLEGE=CSE ubuntu
+npm install
+git status
